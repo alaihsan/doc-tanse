@@ -1,47 +1,31 @@
----
 sidebar_position: 1
----
 
-# Tutorial Intro
+Pengenalan Tanse App
 
-Let's discover **Docusaurus in less than 5 minutes**.
+Selamat datang di dokumentasi Tanse App (Aplikasi Pencatatan Pelanggaran Murid).
 
-## Getting Started
+Aplikasi ini dirancang khusus untuk membantu sekolah, guru BK, dan staf kesiswaan dalam mencatat, memantau, dan mengelola kedisiplinan siswa secara digital, transparan, dan terstruktur.
 
-Get started by **creating a new site**.
+Mengapa Menggunakan Tanse App?
 
-Or **try Docusaurus immediately** with **[docusaurus.new](https://docusaurus.new)**.
+Buku kasus konvensional seringkali hilang, rusak, atau sulit dicari datanya. Tanse App hadir sebagai solusi modern dengan keunggulan:
 
-### What you'll need
+Pencatatan Digital: Data tersimpan aman di database.
 
-- [Node.js](https://nodejs.org/en/download/) version 20.0 or above:
-  - When installing Node.js, you are recommended to check all checkboxes related to dependencies.
+Bukti Visual: Mendukung upload foto bukti pelanggaran.
 
-## Generate a new site
+Sistem Poin: Otomatisasi perhitungan poin pelanggaran (Ringan/Sedang/Berat).
 
-Generate a new Docusaurus site using the **classic template**.
+Fitur Remisi: Memungkinkan pengurangan sanksi jika siswa berkelakuan baik.
 
-The classic template will automatically be added to your project after you run the command:
+Cetak Laporan: Cetak surat bukti pelanggaran atau laporan kelas dengan satu klik.
 
-```bash
-npm init docusaurus@latest my-website classic
-```
+Siapa Pengguna Aplikasi Ini?
 
-You can type this command into Command Prompt, Powershell, Terminal, or any other integrated terminal of your code editor.
+Aplikasi ini memiliki dua peran utama:
 
-The command also installs all necessary dependencies you need to run Docusaurus.
+Super Admin: Pengelola utama sistem yang bertugas membuatkan akun untuk sekolah-sekolah baru.
 
-## Start your site
+Admin Sekolah (Guru/Staf): Pengguna sehari-hari yang mengelola data siswa, mencatat pelanggaran, dan mengatur kebijakan sekolah.
 
-Run the development server:
-
-```bash
-cd my-website
-npm run start
-```
-
-The `cd` command changes the directory you're working with. In order to work with your newly created Docusaurus site, you'll need to navigate the terminal there.
-
-The `npm run start` command builds your website locally and serves it through a development server, ready for you to view at http://localhost:3000/.
-
-Open `docs/intro.md` (this page) and edit some lines: the site **reloads automatically** and displays your changes.
+Mari mulai mempelajari cara menggunakan aplikasi ini!
